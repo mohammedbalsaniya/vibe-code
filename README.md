@@ -1,2 +1,0 @@
-# vibe-code
-# vibe-code
